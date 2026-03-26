@@ -1,0 +1,21 @@
+{
+  "name": "crm-swagger-service",
+  "version": "1.0.0",
+  "description": "Standalone OpenAPI / Swagger UI microservice for CRM APIs (no Laravel dependency)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "generate:openapi": "node scripts/generate-openapi.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "js-yaml": "^4.1.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
